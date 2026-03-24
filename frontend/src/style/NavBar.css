@@ -1,0 +1,40 @@
+.nav-bar {
+    height: 12vh;
+    width: 100%;
+    background: #77b2c9;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 2rem;
+    margin-left: 30px;
+    color: beige;
+}
+.logo:hover{
+    color: rgb(101, 101, 175);
+}
+
+.ul {
+    display: flex;
+    margin-right: 170px;
+}
+
+.ul li {
+    margin: 0 50px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    list-style: none;
+}
+
+.li :hover{
+    color: rgb(101, 101, 175);
+}
+
+.li a {
+    text-decoration: none;
+    color: #fff;
+
+}

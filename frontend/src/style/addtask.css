@@ -1,0 +1,70 @@
+.container {
+    margin-top: 5%;
+    margin-left: 35%;
+    width: 36%;
+    height: 33vw;
+    border-radius: 10px;
+    background-color: rgb(249, 247, 251);
+    box-shadow: 0px 8px 10px rgb(71, 156, 198);
+    /* border: 2px solid black; */
+}
+
+.task {
+    text-align: center;
+    padding: 30px;
+    color: rgb(71, 156, 198);
+}
+
+.form {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.tital {
+    margin-right: 54vh;
+}
+
+input {
+    height: 6vh;
+    width: 60vh;
+    font-size: 1rem;
+    font-weight: 500;
+    padding-left: 5px;
+    border-radius: 5px;
+    border: 1px solid white;
+    margin-bottom: 25px;
+    box-shadow: 0px 8px 10px rgb(71, 156, 198);
+}
+
+textarea {
+    font-size: 1.1rem;
+    font-weight: 500;
+    padding-left: 5px;
+    padding-top: 5px;
+    border-radius: 5px;
+    width: 60vh;
+    height: 15vh;
+    box-shadow: 0px 8px 10px rgb(71, 156, 198);
+
+}
+
+label {
+    margin-right: 44vh;
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    color: rgb(71, 156, 198);
+    /* box-shadow: 0px 8px 10px rgb(71, 156, 198); */
+}
+
+.btn {
+    margin-top: 7vh;
+    font-size: 16px;
+    font-weight: 600;
+    color: rgb(71, 156, 198);
+    width: 120px;
+    height: 40px;
+    border-radius: 5px;
+    box-shadow: 0px 8px 10px rgb(71, 156, 198);
+    cursor: pointer;
+}
